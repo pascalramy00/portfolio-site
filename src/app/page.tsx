@@ -1,6 +1,5 @@
 import Hero from "@/components/ui/sections/Hero";
 import Contact from "@/components/ui/sections/Contact";
-import About from "@/components/ui/sections/About";
 import Stack from "@/components/ui/sections/Stack";
 import Projects from "@/components/ui/sections/Projects";
 import ChevronAnimation from "@/components/ui/animations/ChevronAnimation";
@@ -14,7 +13,6 @@ export default function Home() {
       <Projects />
       <Stack />
       <Contact />
-      <About />
       <ChevronAnimation className="absolute bottom-0 left-[46%] lg:left-[50%]" />
       <ScrollToTop2 />
       <ScrollProgressBar />

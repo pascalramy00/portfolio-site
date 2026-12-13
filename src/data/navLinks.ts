@@ -4,7 +4,6 @@ import {
   CodeBracketIcon,
   CircleStackIcon,
   EnvelopeIcon,
-  UserIcon,
 } from "@heroicons/react/24/solid";
 
 export const navLinks: NavLinkType[] = [
@@ -13,7 +12,6 @@ export const navLinks: NavLinkType[] = [
     href: "#home",
     Icon: HomeIcon,
   },
-  { label: "About", href: "#about", Icon: UserIcon },
   { label: "Stack", href: "#stack", Icon: CircleStackIcon },
   { label: "Projects", href: "#projects", Icon: CodeBracketIcon },
   { label: "Contact", href: "#contact", Icon: EnvelopeIcon },
